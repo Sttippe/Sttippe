@@ -4,39 +4,39 @@
 
 # Vinicius Souza Sttippe
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=F97316&center=true&vCenter=true&width=560&lines=Engenharia+de+Controle+e+Automa%C3%A7%C3%A3o;Automa%C3%A7%C3%A3o+%7C+Python+%7C+An%C3%A1lise+de+Dados;Estagi%C3%A1rio+no+Ita%C3%BA+Unibanco;Sensores+%7C+Esteira+%7C+Bra%C3%A7o+Rob%C3%B3tico" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=F97316&center=true&vCenter=true&width=560&lines=Programa%C3%A7%C3%A3o%2C+IA+e+Automa%C3%A7%C3%A3o;Python+%E2%80%A2+SQL+%E2%80%A2+An%C3%A1lise+de+Dados;Melhoria+de+Processos;Estagi%C3%A1rio+no+Ita%C3%BA+Unibanco" alt="Typing SVG" />
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o-F97316?style=for-the-badge&logo=robotframework&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/IA_e_Automa%C3%A7%C3%A3o-F97316?style=for-the-badge&logo=robotframework&logoColor=white" />
 <img src="https://img.shields.io/badge/An%C3%A1lise_de_Dados-0EA5E9?style=for-the-badge&logo=databricks&logoColor=white" />
 
 </div>
 
 ## Sobre mim
 
-Estudante de **Engenharia de Controle e Automação** na Faculdade Engenheiro Salvador Arena (FESA), técnico em **Automação Industrial** pela ETEC Lauro Gomes e com formação em **Manutenção Elétrica** pelo Senai. Atuo como **estagiário no Itaú Unibanco** (PCP SPOJ, via CIEE), trabalhando com dados, planilhas, indicadores e automação de processos.
-
-Meu foco é unir o mundo da automação industrial com o de dados e software: sensores, eletrônica e robótica de um lado; Python, Excel e análise de dados do outro.
+Desenvolvedor autodidata focado em **programação**, **IA aplicada**, **automação** e **melhoria de processos**. Atuo como estagiário no **Itaú Unibanco**, trabalhando com dados e automação, e uso Python e SQL para transformar rotinas manuais em soluções automatizadas. Minha base é a formação em Engenharia de Controle e Automação.
 
 ## O que eu faço
 
-- Automação de planilhas e relatórios com **Python** e **Excel**
-- Limpeza, organização e análise de dados
-- Indicadores (KPIs) e acompanhamento de processos operacionais
-- Projetos de automação com sensores, esteira automatizada e braço robótico
+- Desenvolvimento em **Python**
+- Consultas e modelagem de dados com **SQL**
+- Automação de processos e rotinas
+- **IA aplicada** a problemas reais
+- Análise de dados e indicadores
+- Melhoria contínua de processos
 
 ## Tecnologias
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode,linux&theme=dark" alt="Tecnologias" />
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github,vscode,linux&theme=dark" alt="Tecnologias" />
 
 </div>
 
 ## Projetos em destaque
 
-- [automacao-planilha-python](https://github.com/Sttippe/automacao-planilha-python) — automação de planilha de vendas em Python, com limpeza de dados e geração automática de relatório
+- [automacao-planilha-python](https://github.com/Sttippe/automacao-planilha-python) — automação em Python com limpeza de dados e geração automática de relatório
 - **Projeto Integrador III** — automação com sensores, esteira e braço robótico
 
 <div align="center">
