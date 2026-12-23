@@ -1,3 +1,5 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=F97316&height=180&section=header&text=Vinicius%20Sttippe&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Banner" />
+
 <div align="center">
 
 # Vinicius Souza Sttippe
@@ -24,6 +26,14 @@ Meu foco é unir o mundo da automação industrial com o de dados e software: se
 - Indicadores (KPIs) e acompanhamento de processos operacionais
 - Projetos de automação com sensores, esteira automatizada e braço robótico
 
+## Tecnologias
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,excel,git,github,vscode,linux&theme=dark" alt="Tecnologias" />
+
+</div>
+
 ## Projetos em destaque
 
 - [automacao-planilha-python](https://github.com/Sttippe/automacao-planilha-python) — automação de planilha de vendas em Python, com limpeza de dados e geração automática de relatório
@@ -32,8 +42,9 @@ Meu foco é unir o mundo da automação industrial com o de dados e software: se
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Sttippe&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="GitHub Stats" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sttippe&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Top Langs" height="160" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-sttippe/)
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=F97316&height=180&section=footer&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Rodapé" />
