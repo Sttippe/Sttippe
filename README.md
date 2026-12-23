@@ -1,39 +1,39 @@
-# Olá, eu sou Vinicius Souza Sttippe 👋
+<div align="center">
 
-Estudante de **Engenharia de Controle e Automação**, com interesse em automação, programação em **Python** e **análise de dados**. Atualmente sou estagiário no **Itaú**.
+# Vinicius Souza Sttippe
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=F97316&center=true&vCenter=true&width=560&lines=Engenharia+de+Controle+e+Automa%C3%A7%C3%A3o;Automa%C3%A7%C3%A3o+%7C+Python+%7C+An%C3%A1lise+de+Dados;Estagi%C3%A1rio+no+Ita%C3%BA+Unibanco;Sensores+%7C+Esteira+%7C+Bra%C3%A7o+Rob%C3%B3tico" alt="Typing SVG" />
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o-F97316?style=for-the-badge&logo=robotframework&logoColor=white" />
+<img src="https://img.shields.io/badge/An%C3%A1lise_de_Dados-0EA5E9?style=for-the-badge&logo=databricks&logoColor=white" />
+
+</div>
 
 ## Sobre mim
 
-- 🎓 Engenharia de Controle e Automação
-- 💼 Estagiário no Itaú
-- 📍 Diadema, SP
-- 🔧 Interesse em automação, sistemas de controle, sensores e robótica
-- 🐍 Uso Python para automação de tarefas e análise de dados
+Estudante de **Engenharia de Controle e Automação** na Faculdade Engenheiro Salvador Arena (FESA), técnico em **Automação Industrial** pela ETEC Lauro Gomes e com formação em **Manutenção Elétrica** pelo Senai. Atuo como **estagiário no Itaú Unibanco** (PCP SPOJ, via CIEE), trabalhando com dados, planilhas, indicadores e automação de processos.
 
-## Áreas de interesse
+Meu foco é unir o mundo da automação industrial com o de dados e software: sensores, eletrônica e robótica de um lado; Python, Excel e análise de dados do outro.
 
-- Automação e sistemas de controle
-- Python aplicado à automação e ao tratamento de dados
-- Análise de dados e geração de relatórios
-- Sensores, instrumentação e sistemas embarcados
-- Robótica
+## O que eu faço
 
-## Projetos e estudos
+- Automação de planilhas e relatórios com **Python** e **Excel**
+- Limpeza, organização e análise de dados
+- Indicadores (KPIs) e acompanhamento de processos operacionais
+- Projetos de automação com sensores, esteira automatizada e braço robótico
 
-- **Sensores e instrumentação:** estudos e práticas envolvendo leitura e interpretação de sinais de sensores.
-- **Esteira automatizada:** projeto voltado ao controle e à automação de uma esteira.
-- **Braço robótico:** estudos e práticas de controle e movimentação de um braço robótico.
-- **Automação com Python:** scripts para automatizar tarefas, organizar planilhas e gerar relatórios.
+## Projetos em destaque
 
-## Tecnologias e ferramentas
+- [automacao-planilha-python](https://github.com/Sttippe/automacao-planilha-python) — automação de planilha de vendas em Python, com limpeza de dados e geração automática de relatório
+- **Projeto Integrador III** — automação com sensores, esteira e braço robótico
 
-- Python
-- Análise e tratamento de dados
-- Automação de planilhas e relatórios
-- Sistemas de controle e automação
+<div align="center">
 
-## Contato
+<img src="https://github-readme-stats.vercel.app/api?username=Sttippe&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="GitHub Stats" height="160" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sttippe&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Top Langs" height="160" />
 
-- 💼 LinkedIn: [linkedin.com/in/vinicius-sttippe](https://www.linkedin.com/in/vinicius-sttippe/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-sttippe/)
 
-Sinta-se à vontade para conhecer meus repositórios e entrar em contato pelo LinkedIn.
+</div>
