@@ -30,7 +30,7 @@ Meu foco é unir o mundo da automação industrial com o de dados e software: se
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,excel,git,github,vscode,linux&theme=dark" alt="Tecnologias" />
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode,linux&theme=dark" alt="Tecnologias" />
 
 </div>
 
